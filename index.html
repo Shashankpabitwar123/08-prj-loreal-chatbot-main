@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>L'Oréal Beauty Chatbot</title>
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="page-wrapper">
+      <!------- Header / Branding ------->
+      <header class="site-header">
+        <div class="brand-lockup">
+          <img
+            src="img/loreal-logo.png"
+            alt="L'Oréal Paris logo"
+            class="brand-logo"
+          />
+          <div class="brand-text">
+            <h1 class="site-title">L'Oréal Beauty Chat</h1>
+            <p class="site-tagline">
+              Discover products, build routines, and get beauty tips — all from
+              the L'Oréal universe.
+            </p>
+          </div>
+        </div>
+      </header>
+
+      <!------- Latest Question ------->
+      <section class="latest-question">
+        <h2 class="latest-label">Your last question</h2>
+        <p id="latestQuestion" class="latest-text">
+          Ask me anything about L'Oréal makeup, skincare, haircare, or
+          fragrance.
+        </p>
+      </section>
+
+      <!------- Chat Area ------->
+      <main>
+        <section class="chatbox">
+          <div id="chatWindow" class="chat-window">
+            <!-- messages will be appended here via JS -->
+          </div>
+
+          <form id="chatForm" class="chat-form">
+            <label for="userInput" class="visually-hidden"
+              >Type your question for the L'Oréal assistant</label
+            >
+            <input
+              id="userInput"
+              type="text"
+              name="userInput"
+              placeholder="Ask about shades, routines, ingredients, or product suggestions…"
+              autocomplete="off"
+              required
+            />
+            <button type="submit" id="sendBtn">
+              <span class="material-icons">send</span>
+              <span class="visually-hidden">Send</span>
+            </button>
+          </form>
+        </section>
+      </main>
+
+      <!------- Footer Links ------->
+      <footer class="site-footer">
+        <p>&copy; 2025 L'Oréal · Student demo chatbot experience.</p>
+        <nav>
+          <!-- These URLs are placeholders -->
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Contact</a>
+        </nav>
+      </footer>
+    </div>
+
+    <!-- When using Cloudflare Workers you do not need secrets.js on the front-end -->
+    <script src="script.js"></script>
+  </body>
+</html>

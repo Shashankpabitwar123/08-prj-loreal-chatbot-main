@@ -1,0 +1,256 @@
+/* ——— Reset ——— */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ——— Brand tokens (L'Oréal inspired) ——— */
+:root {
+  --loreal-black: #111111;
+  --loreal-gold: #d4a75b;
+  --loreal-ivory: #f5f0e8;
+  --loreal-grey: #777777;
+  --border-soft: #e0d6c5;
+}
+
+/* ——— Body & layout ——— */
+body {
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  color: var(--loreal-black);
+  background: radial-gradient(
+    circle at top left,
+    #ffffff 0,
+    #faf5ee 40%,
+    #f0e4d2 100%
+  );
+  display: flex;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 24px;
+  padding: 32px 28px 40px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+}
+
+/* ——— Header / branding ——— */
+.site-header {
+  border-bottom: 1px solid var(--border-soft);
+  padding-bottom: 20px;
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.brand-logo {
+  height: 44px;
+  width: auto;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.site-title {
+  font-size: 24px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.site-tagline {
+  font-size: 14px;
+  color: var(--loreal-grey);
+}
+
+/* ——— Latest question card ——— */
+.latest-question {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1px solid var(--border-soft);
+  background: linear-gradient(120deg, #fffdf8, #f7efe2);
+}
+
+.latest-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--loreal-grey);
+  margin-bottom: 4px;
+}
+
+.latest-text {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ——— Chat area ——— */
+.chatbox {
+  margin: 26px 0 8px;
+}
+
+.chat-window {
+  height: 360px;
+  border-radius: 18px;
+  padding: 18px 18px 20px;
+  font-size: 15px;
+  line-height: 1.6;
+  overflow-y: auto;
+  background: linear-gradient(180deg, #ffffff 0, #f9f4eb 100%);
+  border: 1px solid var(--border-soft);
+}
+
+/* message bubbles */
+.message {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 18px;
+  margin-bottom: 10px;
+  word-wrap: break-word;
+}
+
+.user-message {
+  margin-left: auto;
+  background: var(--loreal-black);
+  color: #ffffff;
+}
+
+.bot-message {
+  margin-right: auto;
+  background: #ffffff;
+  border: 1px solid var(--border-soft);
+}
+
+.message-meta {
+  font-size: 11px;
+  color: var(--loreal-grey);
+  margin-bottom: 4px;
+}
+
+.typing-indicator {
+  font-size: 13px;
+  color: var(--loreal-grey);
+  font-style: italic;
+}
+
+/* ——— Chat form ——— */
+.chat-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.chat-form input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-soft);
+  font-size: 15px;
+  background: #ffffff;
+}
+
+.chat-form input::placeholder {
+  color: #b4a89a;
+}
+
+.chat-form input:focus {
+  outline: 2px solid var(--loreal-black);
+}
+
+/* send button */
+.chat-form button {
+  border: none;
+  border-radius: 999px;
+  padding: 0 18px;
+  background: var(--loreal-black);
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.chat-form button:hover {
+  background: var(--loreal-gold);
+  transform: translateY(-1px);
+}
+
+.chat-form button:active {
+  transform: translateY(1px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* material icon size */
+.material-icons {
+  font-size: 22px;
+}
+
+/* ——— Footer ——— */
+.site-footer {
+  margin: 40px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--loreal-grey);
+}
+
+.site-footer nav {
+  margin-top: 10px;
+}
+
+.site-footer a {
+  margin: 0 8px;
+  color: var(--loreal-black);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.site-footer a:hover {
+  color: var(--loreal-gold);
+}
+
+/* ——— Accessibility helper ——— */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ——— Small screens ——— */
+@media (max-width: 600px) {
+  .page-wrapper {
+    padding: 24px 18px 32px;
+  }
+
+  .site-title {
+    font-size: 18px;
+  }
+
+  .brand-logo {
+    height: 36px;
+  }
+
+  .chat-window {
+    height: 320px;
+  }
+}
